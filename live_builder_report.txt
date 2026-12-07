@@ -1,15 +1,15 @@
 智能直播源聚合报告（云端自动更新）
-时间：2026/12/6 03:22:15
+时间：2026/12/7 03:41:24
 ========================================
-[拉取] iptv-org中文 | 226 频道 | https://iptv-org.github.io/iptv/languages/zho.m3u
+[拉取] iptv-org中文 | 229 频道 | https://iptv-org.github.io/iptv/languages/zho.m3u
 [拉取] 海外中文大包 | 344 频道 | https://m3u.ibert.me/o_s_cn.m3u
 [拉取] 香港台 | 18 频道 | https://iptv-org.github.io/iptv/countries/hk.m3u
-[拉取] 大陆台 | 153 频道 | https://iptv-org.github.io/iptv/countries/cn.m3u
+[拉取] 大陆台 | 156 频道 | https://iptv-org.github.io/iptv/countries/cn.m3u
 [拉取] 大陆补充 | 103 频道 | https://m3u.ibert.me/cn_c.m3u
 [拉取失败] 香港专源iill | fetch failed
-[解析] 上游条目 844 条 → 剔除 IPv6 28 条、黑名单域名 0 条、.ctv推广流 75 条、关键词 0 条 → 合并为 507 个频道名
-[探测] 可用频道 459 个（其中云端探测超时/待定 383 个，香港强制保留 4 个），失效频道 48 个，耗时 93.0s
-[失效示例] CCTV-1 HD (1080p)、CCTV-16 HD (1080p)、CCTV-4K HD (1080p)、Anhui TV (1080p)、Berita RTM (1080p)、Beijing Satellite TV HD (1080p)、Celestial Movies (576i)、CCTV-13 HD (1080p)、Chuxiong News Channel [Not 24/7]、Chuzhou News Channel (1080p)、Chuzhou Public Channel (400p)、Chuzhou Science & Education Channel (400p)、CreaTV Channel 15 (720p)、CTS News [Geo-blocked]、DaAi 2 (720p)、DaAi 1 (720p)、Discovery Channel Southeast Asia (720p)、Dragon TV International、EBC Financial News (1080p) [Not 24/7]、EBC News (1080p) [Not 24/7] 等48 个
-[输出] 已生成 /home/runner/work/hotel-tv/hotel-tv/live_all.m3u（459 个可用频道）
+[解析] 上游条目 850 条 → 剔除 IPv6 28 条、黑名单域名 0 条、.ctv推广流 75 条、关键词 0 条 → 合并为 510 个频道名
+[探测] 可用频道 423 个（其中云端探测超时/待定 331 个，香港强制保留 6 个），失效频道 87 个，耗时 83.6s
+[失效示例] CCTV-1 HD (1080p)、CCTV-16 HD (1080p)、CCTV-4K HD (1080p)、Beijing Satellite TV HD (1080p)、Berita RTM (1080p)、Celestial Movies (576i)、CCTV-13 HD (1080p)、Dragon TV International、Chuxiong News Channel [Not 24/7]、CTS News [Geo-blocked]、DaAi 1 (720p)、Nei Monggol TV 2 Mongolian Culture Channel、SET News (1080p) [Geo-blocked]、Shandong TV Sports Channel (1080p) [Geo-blocked]、Shandong TV Agricultural Science Channel (406p) [Geo-blocked]、Shandong TV Variety Channel (406p) [Geo-blocked]、Shandong TV Life Channel (1080p) [Geo-blocked]、Shandong TV Qilu Channel (1080p) [Geo-blocked]、Shandong TV Children's Channel (406p) [Geo-blocked]、Beijing Traffic Radio TV 等87 个
+[输出] 已生成 /home/runner/work/hotel-tv/hotel-tv/live_all.m3u（423 个可用频道）
 ========================================
-汇总：聚合 459 个可用频道（原 844 条），耗时 93.0s
+汇总：聚合 423 个可用频道（原 850 条），耗时 83.6s
